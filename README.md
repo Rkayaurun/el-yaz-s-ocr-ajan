@@ -1,0 +1,1 @@
+# el-yaz-s-ocr-ajan
